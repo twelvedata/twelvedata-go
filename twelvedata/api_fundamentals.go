@@ -32,7 +32,7 @@ type FundamentalsAPIGetBalanceSheetRequest struct {
 	outputsize *int64
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetBalanceSheetRequest) Symbol(symbol string) FundamentalsAPIGetBalanceSheetRequest {
 	r.symbol = &symbol
 	return r
@@ -74,7 +74,7 @@ func (r FundamentalsAPIGetBalanceSheetRequest) Country(country string) Fundament
 	return r
 }
 
-// The reporting period for the balane sheet data
+// The reporting period for the balance sheet data
 func (r FundamentalsAPIGetBalanceSheetRequest) Period(period PeriodEnum) FundamentalsAPIGetBalanceSheetRequest {
 	r.period = &period
 	return r
@@ -332,7 +332,7 @@ type FundamentalsAPIGetBalanceSheetConsolidatedRequest struct {
 	outputsize *int64
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetBalanceSheetConsolidatedRequest) Symbol(symbol string) FundamentalsAPIGetBalanceSheetConsolidatedRequest {
 	r.symbol = &symbol
 	return r
@@ -632,7 +632,7 @@ type FundamentalsAPIGetCashFlowRequest struct {
 	outputsize *int64
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetCashFlowRequest) Symbol(symbol string) FundamentalsAPIGetCashFlowRequest {
 	r.symbol = &symbol
 	return r
@@ -932,7 +932,7 @@ type FundamentalsAPIGetCashFlowConsolidatedRequest struct {
 	outputsize *int64
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetCashFlowConsolidatedRequest) Symbol(symbol string) FundamentalsAPIGetCashFlowConsolidatedRequest {
 	r.symbol = &symbol
 	return r
@@ -1232,7 +1232,7 @@ type FundamentalsAPIGetDividendsRequest struct {
 	adjust     *bool
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetDividendsRequest) Symbol(symbol string) FundamentalsAPIGetDividendsRequest {
 	r.symbol = &symbol
 	return r
@@ -1286,7 +1286,7 @@ func (r FundamentalsAPIGetDividendsRequest) StartDate(startDate string) Fundamen
 	return r
 }
 
-// End date for the dividend data query. Only dividends with dates on or after this date will be returned. Format &#x60;2006-01-02&#x60;. If provided together with &#x60;range&#x60; parameter, &#x60;range&#x60; will take precedence.
+// End date for the dividend data query. Only dividends with dates on or before this date will be returned. Format &#x60;2006-01-02&#x60;. If provided together with &#x60;range&#x60; parameter, &#x60;range&#x60; will take precedence.
 func (r FundamentalsAPIGetDividendsRequest) EndDate(endDate string) FundamentalsAPIGetDividendsRequest {
 	r.endDate = &endDate
 	return r
@@ -1532,7 +1532,7 @@ type FundamentalsAPIGetDividendsCalendarRequest struct {
 	page       *int64
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetDividendsCalendarRequest) Symbol(symbol string) FundamentalsAPIGetDividendsCalendarRequest {
 	r.symbol = &symbol
 	return r
@@ -1836,7 +1836,7 @@ type FundamentalsAPIGetEarningsRequest struct {
 	dp         *int64
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetEarningsRequest) Symbol(symbol string) FundamentalsAPIGetEarningsRequest {
 	r.symbol = &symbol
 	return r
@@ -2442,7 +2442,7 @@ type FundamentalsAPIGetIncomeStatementRequest struct {
 	outputsize *int64
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetIncomeStatementRequest) Symbol(symbol string) FundamentalsAPIGetIncomeStatementRequest {
 	r.symbol = &symbol
 	return r
@@ -2742,7 +2742,7 @@ type FundamentalsAPIGetIncomeStatementConsolidatedRequest struct {
 	outputsize *int64
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetIncomeStatementConsolidatedRequest) Symbol(symbol string) FundamentalsAPIGetIncomeStatementConsolidatedRequest {
 	r.symbol = &symbol
 	return r
@@ -3278,7 +3278,7 @@ type FundamentalsAPIGetKeyExecutivesRequest struct {
 	country    *string
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetKeyExecutivesRequest) Symbol(symbol string) FundamentalsAPIGetKeyExecutivesRequest {
 	r.symbol = &symbol
 	return r
@@ -4333,7 +4333,7 @@ type FundamentalsAPIGetProfileRequest struct {
 	country    *string
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetProfileRequest) Symbol(symbol string) FundamentalsAPIGetProfileRequest {
 	r.symbol = &symbol
 	return r
@@ -4596,7 +4596,7 @@ type FundamentalsAPIGetSplitsRequest struct {
 	endDate    *string
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetSplitsRequest) Symbol(symbol string) FundamentalsAPIGetSplitsRequest {
 	r.symbol = &symbol
 	return r
@@ -4887,7 +4887,7 @@ type FundamentalsAPIGetSplitsCalendarRequest struct {
 	page       *string
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetSplitsCalendarRequest) Symbol(symbol string) FundamentalsAPIGetSplitsCalendarRequest {
 	r.symbol = &symbol
 	return r
@@ -5183,7 +5183,7 @@ type FundamentalsAPIGetStatisticsRequest struct {
 	country    *string
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIGetStatisticsRequest) Symbol(symbol string) FundamentalsAPIGetStatisticsRequest {
 	r.symbol = &symbol
 	return r
@@ -5447,7 +5447,7 @@ type FundamentalsAPIPressReleasesListParametersRequest struct {
 	outputsize *int64
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r FundamentalsAPIPressReleasesListParametersRequest) Symbol(symbol string) FundamentalsAPIPressReleasesListParametersRequest {
 	r.symbol = &symbol
 	return r

@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Result** | **map[string][]string** | List of ETFs by market | 
+**Result** | **map[string][]string** | List of fund types by country | 
 **Status** | **string** | Status of the response | 
 
 ## Methods

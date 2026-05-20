@@ -120,7 +120,7 @@ import (
 )
 
 func main() {
-	market := openapiclient.MarketEnum("stocks") // MarketEnum | Maket type
+	market := openapiclient.MarketEnum("stocks") // MarketEnum | Market type
 	direction := openapiclient.DirectionEnum("gainers") // DirectionEnum | Specifies direction of the snapshot gainers or losers (optional) (default to "gainers")
 	outputsize := int64(789) // int64 | Specifies the size of the snapshot. Can be in a range from `1` to `50` (optional) (default to 30)
 	country := "country_example" // string | Country of the snapshot, applicable to non-currencies only. Takes country name or alpha code (optional) (default to "USA")
@@ -145,7 +145,7 @@ func main() {
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 **ctx** | **context.Context** | context for authentication, logging, cancellation, deadlines, tracing, etc.
-**market** | [**MarketEnum**](.md) | Maket type | 
+**market** | [**MarketEnum**](.md) | Market type | 
 
 ### Other Parameters
 

@@ -18,7 +18,7 @@ type ResponseMutualFundWorldComposition struct {
 	AssetAllocation    *GetMutualFundsWorld200ResponseMutualFundCompositionAssetAllocation          `json:"asset_allocation,omitempty"`
 	// Top holdings of the fund with their respective weights in the overall portfolio composition
 	TopHoldings   []GetMutualFundsWorld200ResponseMutualFundCompositionTopHoldingsInner `json:"top_holdings,omitempty"`
-	BondBreakdown *ResponseMutualFundWorldCompositionBondBreakdown                      `json:"bond_breakdown,omitempty"`
+	BondBreakdown *GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown     `json:"bond_breakdown,omitempty"`
 }
 
 // NewResponseMutualFundWorldComposition instantiates a new ResponseMutualFundWorldComposition object
@@ -135,9 +135,9 @@ func (o *ResponseMutualFundWorldComposition) SetTopHoldings(v []GetMutualFundsWo
 }
 
 // GetBondBreakdown returns the BondBreakdown field value if set, zero value otherwise.
-func (o *ResponseMutualFundWorldComposition) GetBondBreakdown() ResponseMutualFundWorldCompositionBondBreakdown {
+func (o *ResponseMutualFundWorldComposition) GetBondBreakdown() GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown {
 	if o == nil || IsNil(o.BondBreakdown) {
-		var ret ResponseMutualFundWorldCompositionBondBreakdown
+		var ret GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown
 		return ret
 	}
 	return *o.BondBreakdown
@@ -145,7 +145,7 @@ func (o *ResponseMutualFundWorldComposition) GetBondBreakdown() ResponseMutualFu
 
 // GetBondBreakdownOk returns a tuple with the BondBreakdown field value if set, nil otherwise
 // and a boolean to check if the value has been set.
-func (o *ResponseMutualFundWorldComposition) GetBondBreakdownOk() (*ResponseMutualFundWorldCompositionBondBreakdown, bool) {
+func (o *ResponseMutualFundWorldComposition) GetBondBreakdownOk() (*GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown, bool) {
 	if o == nil || IsNil(o.BondBreakdown) {
 		return nil, false
 	}
@@ -161,8 +161,8 @@ func (o *ResponseMutualFundWorldComposition) HasBondBreakdown() bool {
 	return false
 }
 
-// SetBondBreakdown gets a reference to the given ResponseMutualFundWorldCompositionBondBreakdown and assigns it to the BondBreakdown field.
-func (o *ResponseMutualFundWorldComposition) SetBondBreakdown(v ResponseMutualFundWorldCompositionBondBreakdown) {
+// SetBondBreakdown gets a reference to the given GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown and assigns it to the BondBreakdown field.
+func (o *ResponseMutualFundWorldComposition) SetBondBreakdown(v GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown) {
 	o.BondBreakdown = &v
 }
 

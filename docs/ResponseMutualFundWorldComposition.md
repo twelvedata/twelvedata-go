@@ -7,7 +7,7 @@ Name | Type | Description | Notes
 **MajorMarketSectors** | Pointer to [**[]GetMutualFundsWorld200ResponseMutualFundCompositionMajorMarketSectorsInner**](GetMutualFundsWorld200ResponseMutualFundCompositionMajorMarketSectorsInner.md) | Breakdown of the fund’s portfolio by major industry sectors and their respective weights | [optional] 
 **AssetAllocation** | Pointer to [**GetMutualFundsWorld200ResponseMutualFundCompositionAssetAllocation**](GetMutualFundsWorld200ResponseMutualFundCompositionAssetAllocation.md) |  | [optional] 
 **TopHoldings** | Pointer to [**[]GetMutualFundsWorld200ResponseMutualFundCompositionTopHoldingsInner**](GetMutualFundsWorld200ResponseMutualFundCompositionTopHoldingsInner.md) | Top holdings of the fund with their respective weights in the overall portfolio composition | [optional] 
-**BondBreakdown** | Pointer to [**ResponseMutualFundWorldCompositionBondBreakdown**](ResponseMutualFundWorldCompositionBondBreakdown.md) |  | [optional] 
+**BondBreakdown** | Pointer to [**GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown**](GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown.md) |  | [optional] 
 
 ## Methods
 
@@ -105,20 +105,20 @@ HasTopHoldings returns a boolean if a field has been set.
 
 ### GetBondBreakdown
 
-`func (o *ResponseMutualFundWorldComposition) GetBondBreakdown() ResponseMutualFundWorldCompositionBondBreakdown`
+`func (o *ResponseMutualFundWorldComposition) GetBondBreakdown() GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown`
 
 GetBondBreakdown returns the BondBreakdown field if non-nil, zero value otherwise.
 
 ### GetBondBreakdownOk
 
-`func (o *ResponseMutualFundWorldComposition) GetBondBreakdownOk() (*ResponseMutualFundWorldCompositionBondBreakdown, bool)`
+`func (o *ResponseMutualFundWorldComposition) GetBondBreakdownOk() (*GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown, bool)`
 
 GetBondBreakdownOk returns a tuple with the BondBreakdown field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetBondBreakdown
 
-`func (o *ResponseMutualFundWorldComposition) SetBondBreakdown(v ResponseMutualFundWorldCompositionBondBreakdown)`
+`func (o *ResponseMutualFundWorldComposition) SetBondBreakdown(v GetMutualFundsWorld200ResponseMutualFundCompositionBondBreakdown)`
 
 SetBondBreakdown sets BondBreakdown field to given value.
 

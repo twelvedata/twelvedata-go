@@ -28,7 +28,7 @@ type RegulatoryAPIGetDirectHoldersRequest struct {
 	country    *string
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r RegulatoryAPIGetDirectHoldersRequest) Symbol(symbol string) RegulatoryAPIGetDirectHoldersRequest {
 	r.symbol = &symbol
 	return r
@@ -341,13 +341,13 @@ func (r RegulatoryAPIGetEdgarFilingsArchiveRequest) FormType(formType string) Re
 	return r
 }
 
-// Filter by filled time from
+// Filter by filled date from
 func (r RegulatoryAPIGetEdgarFilingsArchiveRequest) FilledFrom(filledFrom string) RegulatoryAPIGetEdgarFilingsArchiveRequest {
 	r.filledFrom = &filledFrom
 	return r
 }
 
-// Filter by filled time to
+// Filter by filled date to
 func (r RegulatoryAPIGetEdgarFilingsArchiveRequest) FilledTo(filledTo string) RegulatoryAPIGetEdgarFilingsArchiveRequest {
 	r.filledTo = &filledTo
 	return r
@@ -598,7 +598,7 @@ type RegulatoryAPIGetFundHoldersRequest struct {
 	country    *string
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r RegulatoryAPIGetFundHoldersRequest) Symbol(symbol string) RegulatoryAPIGetFundHoldersRequest {
 	r.symbol = &symbol
 	return r
@@ -858,7 +858,7 @@ type RegulatoryAPIGetInsiderTransactionsRequest struct {
 	country    *string
 }
 
-// The ticker symbol of an instrument for which data is requested, e.g., &#x60;AAPL&#x60;, &#x60;TSLA&#x60;. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// The ticker symbol of an instrument for which data is requested, e.g., &#x60;AAPL&#x60;, &#x60;TSLA&#x60;. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r RegulatoryAPIGetInsiderTransactionsRequest) Symbol(symbol string) RegulatoryAPIGetInsiderTransactionsRequest {
 	r.symbol = &symbol
 	return r
@@ -1118,7 +1118,7 @@ type RegulatoryAPIGetInstitutionalHoldersRequest struct {
 	country    *string
 }
 
-// Symbol ticker of instrument. For preffered stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
+// Symbol ticker of instrument. For preferred stocks use dot(.) delimiter. E.g. &#x60;BRK.A&#x60; or &#x60;BRK.B&#x60; will be correct
 func (r RegulatoryAPIGetInstitutionalHoldersRequest) Symbol(symbol string) RegulatoryAPIGetInstitutionalHoldersRequest {
 	r.symbol = &symbol
 	return r

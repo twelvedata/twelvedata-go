@@ -367,7 +367,7 @@ GetMarketMovers Market movers
 The market movers endpoint provides a ranked list of the top-gaining and losing assets for the current trading day. It returns detailed data on the highest percentage price increases and decreases since the previous day's close. This endpoint supports international equities, forex, and cryptocurrencies, enabling users to quickly identify significant market movements across various asset classes.
 
 	@param ctx context.Context - for authentication, logging, cancellation, deadlines, tracing, etc. Passed from http.Request or context.Background().
-	@param market Maket type
+	@param market Market type
 	@return MarketDataAPIGetMarketMoversRequest
 */
 func (a *MarketDataAPIService) GetMarketMovers(ctx context.Context, market MarketEnum) MarketDataAPIGetMarketMoversRequest {

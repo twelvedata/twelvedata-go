@@ -15,7 +15,7 @@ var _ MappedNullable = &GetETFsFamily200Response{}
 
 // GetETFsFamily200Response struct for GetETFsFamily200Response
 type GetETFsFamily200Response struct {
-	// List of ETFs by country
+	// List of fund families by country
 	Result map[string][]string `json:"result"`
 	// Status of the response
 	Status string `json:"status"`
