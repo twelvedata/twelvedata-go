@@ -6,10 +6,10 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Symbol** | **string** | The ticker symbol of an instrument for which data was requested. | 
 **Interval** | **string** | The time gap between consecutive data points. | 
-**Currency** | **string** | The currency of a traded instrument. | 
-**ExchangeTimezone** | **string** | The timezone of the exchange where the instrument is traded. | 
-**Exchange** | **string** | The exchange name where the instrument is traded. | 
-**MicCode** | **string** | The Market Identifier Code (MIC) of the exchange where the instrument is traded. | 
+**Currency** | Pointer to **string** | The currency of a traded instrument. | [optional] 
+**ExchangeTimezone** | Pointer to **string** | The timezone of the exchange where the instrument is traded. | [optional] 
+**Exchange** | Pointer to **string** | The exchange name where the instrument is traded. | [optional] 
+**MicCode** | Pointer to **string** | The Market Identifier Code (MIC) of the exchange where the instrument is traded. | [optional] 
 **Type** | **string** | The asset class to which the instrument belongs. | 
 **Indicator** | [**GetTimeSeriesMom200ResponseMetaIndicator**](GetTimeSeriesMom200ResponseMetaIndicator.md) |  | 
 
@@ -17,7 +17,7 @@ Name | Type | Description | Notes
 
 ### NewGetTimeSeriesMom200ResponseMeta
 
-`func NewGetTimeSeriesMom200ResponseMeta(symbol string, interval string, currency string, exchangeTimezone string, exchange string, micCode string, type_ string, indicator GetTimeSeriesMom200ResponseMetaIndicator, ) *GetTimeSeriesMom200ResponseMeta`
+`func NewGetTimeSeriesMom200ResponseMeta(symbol string, interval string, type_ string, indicator GetTimeSeriesMom200ResponseMetaIndicator, ) *GetTimeSeriesMom200ResponseMeta`
 
 NewGetTimeSeriesMom200ResponseMeta instantiates a new GetTimeSeriesMom200ResponseMeta object
 This constructor will assign default values to properties that have it defined,
@@ -91,6 +91,11 @@ and a boolean to check if the value has been set.
 
 SetCurrency sets Currency field to given value.
 
+### HasCurrency
+
+`func (o *GetTimeSeriesMom200ResponseMeta) HasCurrency() bool`
+
+HasCurrency returns a boolean if a field has been set.
 
 ### GetExchangeTimezone
 
@@ -111,6 +116,11 @@ and a boolean to check if the value has been set.
 
 SetExchangeTimezone sets ExchangeTimezone field to given value.
 
+### HasExchangeTimezone
+
+`func (o *GetTimeSeriesMom200ResponseMeta) HasExchangeTimezone() bool`
+
+HasExchangeTimezone returns a boolean if a field has been set.
 
 ### GetExchange
 
@@ -131,6 +141,11 @@ and a boolean to check if the value has been set.
 
 SetExchange sets Exchange field to given value.
 
+### HasExchange
+
+`func (o *GetTimeSeriesMom200ResponseMeta) HasExchange() bool`
+
+HasExchange returns a boolean if a field has been set.
 
 ### GetMicCode
 
@@ -151,6 +166,11 @@ and a boolean to check if the value has been set.
 
 SetMicCode sets MicCode field to given value.
 
+### HasMicCode
+
+`func (o *GetTimeSeriesMom200ResponseMeta) HasMicCode() bool`
+
+HasMicCode returns a boolean if a field has been set.
 
 ### GetType
 

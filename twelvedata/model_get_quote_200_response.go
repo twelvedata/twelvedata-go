@@ -20,7 +20,7 @@ type GetQuote200Response struct {
 	// Name of the instrument
 	Name string `json:"name"`
 	// Exchange where instrument is traded
-	Exchange string `json:"exchange"`
+	Exchange *string `json:"exchange,omitempty"`
 	// Market identifier code (MIC) under ISO 10383 standard. Available for stocks, ETFs, mutual funds, bonds
 	MicCode *string `json:"mic_code,omitempty"`
 	// Currency in which the equity is denominated. Available for stocks, ETFs, mutual funds, bonds
@@ -74,11 +74,10 @@ type _GetQuote200Response GetQuote200Response
 // This constructor will assign default values to properties that have it defined,
 // and makes sure properties required by API are set, but the set of arguments
 // will change when the set of required properties is changed
-func NewGetQuote200Response(symbol string, name string, exchange string, datetime string, timestamp int64, open string, high string, low string, close string, previousClose string, change string, percentChange string, isMarketOpen bool, fiftyTwoWeek GetQuote200ResponseFiftyTwoWeek) *GetQuote200Response {
+func NewGetQuote200Response(symbol string, name string, datetime string, timestamp int64, open string, high string, low string, close string, previousClose string, change string, percentChange string, isMarketOpen bool, fiftyTwoWeek GetQuote200ResponseFiftyTwoWeek) *GetQuote200Response {
 	this := GetQuote200Response{}
 	this.Symbol = symbol
 	this.Name = name
-	this.Exchange = exchange
 	this.Datetime = datetime
 	this.Timestamp = timestamp
 	this.Open = open
@@ -149,28 +148,36 @@ func (o *GetQuote200Response) SetName(v string) {
 	o.Name = v
 }
 
-// GetExchange returns the Exchange field value
+// GetExchange returns the Exchange field value if set, zero value otherwise.
 func (o *GetQuote200Response) GetExchange() string {
-	if o == nil {
+	if o == nil || IsNil(o.Exchange) {
 		var ret string
 		return ret
 	}
-
-	return o.Exchange
+	return *o.Exchange
 }
 
-// GetExchangeOk returns a tuple with the Exchange field value
+// GetExchangeOk returns a tuple with the Exchange field value if set, nil otherwise
 // and a boolean to check if the value has been set.
 func (o *GetQuote200Response) GetExchangeOk() (*string, bool) {
-	if o == nil {
+	if o == nil || IsNil(o.Exchange) {
 		return nil, false
 	}
-	return &o.Exchange, true
+	return o.Exchange, true
 }
 
-// SetExchange sets field value
+// HasExchange returns a boolean if a field has been set.
+func (o *GetQuote200Response) HasExchange() bool {
+	if o != nil && !IsNil(o.Exchange) {
+		return true
+	}
+
+	return false
+}
+
+// SetExchange gets a reference to the given string and assigns it to the Exchange field.
 func (o *GetQuote200Response) SetExchange(v string) {
-	o.Exchange = v
+	o.Exchange = &v
 }
 
 // GetMicCode returns the MicCode field value if set, zero value otherwise.
@@ -833,7 +840,9 @@ func (o GetQuote200Response) ToMap() (map[string]interface{}, error) {
 	toSerialize := map[string]interface{}{}
 	toSerialize["symbol"] = o.Symbol
 	toSerialize["name"] = o.Name
-	toSerialize["exchange"] = o.Exchange
+	if !IsNil(o.Exchange) {
+		toSerialize["exchange"] = o.Exchange
+	}
 	if !IsNil(o.MicCode) {
 		toSerialize["mic_code"] = o.MicCode
 	}
@@ -891,7 +900,6 @@ func (o *GetQuote200Response) UnmarshalJSON(data []byte) (err error) {
 	requiredProperties := []string{
 		"symbol",
 		"name",
-		"exchange",
 		"datetime",
 		"timestamp",
 		"open",

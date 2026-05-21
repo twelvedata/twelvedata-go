@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Symbol** | **string** | Symbol passed | 
 **Name** | **string** | Name of the instrument | 
-**Exchange** | **string** | Exchange where instrument is traded | 
+**Exchange** | Pointer to **string** | Exchange where instrument is traded | [optional] 
 **MicCode** | Pointer to **string** | Market identifier code (MIC) under ISO 10383 standard. Available for stocks, ETFs, mutual funds, bonds | [optional] 
 **Currency** | Pointer to **string** | Currency in which the equity is denominated. Available for stocks, ETFs, mutual funds, bonds | [optional] 
 **Datetime** | **string** | Datetime in defined timezone referring to when the bar with specified interval was opened | 
@@ -35,7 +35,7 @@ Name | Type | Description | Notes
 
 ### NewGetQuote200Response
 
-`func NewGetQuote200Response(symbol string, name string, exchange string, datetime string, timestamp int64, open string, high string, low string, close string, previousClose string, change string, percentChange string, isMarketOpen bool, fiftyTwoWeek GetQuote200ResponseFiftyTwoWeek, ) *GetQuote200Response`
+`func NewGetQuote200Response(symbol string, name string, datetime string, timestamp int64, open string, high string, low string, close string, previousClose string, change string, percentChange string, isMarketOpen bool, fiftyTwoWeek GetQuote200ResponseFiftyTwoWeek, ) *GetQuote200Response`
 
 NewGetQuote200Response instantiates a new GetQuote200Response object
 This constructor will assign default values to properties that have it defined,
@@ -109,6 +109,11 @@ and a boolean to check if the value has been set.
 
 SetExchange sets Exchange field to given value.
 
+### HasExchange
+
+`func (o *GetQuote200Response) HasExchange() bool`
+
+HasExchange returns a boolean if a field has been set.
 
 ### GetMicCode
 

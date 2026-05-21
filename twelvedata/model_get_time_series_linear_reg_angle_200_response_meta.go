@@ -20,13 +20,13 @@ type GetTimeSeriesLinearRegAngle200ResponseMeta struct {
 	// The time gap between consecutive data points.
 	Interval string `json:"interval"`
 	// The currency of a traded instrument.
-	Currency string `json:"currency"`
+	Currency *string `json:"currency,omitempty"`
 	// The timezone of the exchange where the instrument is traded.
-	ExchangeTimezone string `json:"exchange_timezone"`
+	ExchangeTimezone *string `json:"exchange_timezone,omitempty"`
 	// The exchange name where the instrument is traded.
-	Exchange string `json:"exchange"`
+	Exchange *string `json:"exchange,omitempty"`
 	// The Market Identifier Code (MIC) of the exchange where the instrument is traded.
-	MicCode string `json:"mic_code"`
+	MicCode *string `json:"mic_code,omitempty"`
 	// The asset class to which the instrument belongs.
 	Type      string                                              `json:"type"`
 	Indicator GetTimeSeriesLinearRegAngle200ResponseMetaIndicator `json:"indicator"`
@@ -38,14 +38,10 @@ type _GetTimeSeriesLinearRegAngle200ResponseMeta GetTimeSeriesLinearRegAngle200R
 // This constructor will assign default values to properties that have it defined,
 // and makes sure properties required by API are set, but the set of arguments
 // will change when the set of required properties is changed
-func NewGetTimeSeriesLinearRegAngle200ResponseMeta(symbol string, interval string, currency string, exchangeTimezone string, exchange string, micCode string, type_ string, indicator GetTimeSeriesLinearRegAngle200ResponseMetaIndicator) *GetTimeSeriesLinearRegAngle200ResponseMeta {
+func NewGetTimeSeriesLinearRegAngle200ResponseMeta(symbol string, interval string, type_ string, indicator GetTimeSeriesLinearRegAngle200ResponseMetaIndicator) *GetTimeSeriesLinearRegAngle200ResponseMeta {
 	this := GetTimeSeriesLinearRegAngle200ResponseMeta{}
 	this.Symbol = symbol
 	this.Interval = interval
-	this.Currency = currency
-	this.ExchangeTimezone = exchangeTimezone
-	this.Exchange = exchange
-	this.MicCode = micCode
 	this.Type = type_
 	this.Indicator = indicator
 	return &this
@@ -107,100 +103,132 @@ func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) SetInterval(v string) {
 	o.Interval = v
 }
 
-// GetCurrency returns the Currency field value
+// GetCurrency returns the Currency field value if set, zero value otherwise.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) GetCurrency() string {
-	if o == nil {
+	if o == nil || IsNil(o.Currency) {
 		var ret string
 		return ret
 	}
-
-	return o.Currency
+	return *o.Currency
 }
 
-// GetCurrencyOk returns a tuple with the Currency field value
+// GetCurrencyOk returns a tuple with the Currency field value if set, nil otherwise
 // and a boolean to check if the value has been set.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) GetCurrencyOk() (*string, bool) {
-	if o == nil {
+	if o == nil || IsNil(o.Currency) {
 		return nil, false
 	}
-	return &o.Currency, true
+	return o.Currency, true
 }
 
-// SetCurrency sets field value
+// HasCurrency returns a boolean if a field has been set.
+func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) HasCurrency() bool {
+	if o != nil && !IsNil(o.Currency) {
+		return true
+	}
+
+	return false
+}
+
+// SetCurrency gets a reference to the given string and assigns it to the Currency field.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) SetCurrency(v string) {
-	o.Currency = v
+	o.Currency = &v
 }
 
-// GetExchangeTimezone returns the ExchangeTimezone field value
+// GetExchangeTimezone returns the ExchangeTimezone field value if set, zero value otherwise.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) GetExchangeTimezone() string {
-	if o == nil {
+	if o == nil || IsNil(o.ExchangeTimezone) {
 		var ret string
 		return ret
 	}
-
-	return o.ExchangeTimezone
+	return *o.ExchangeTimezone
 }
 
-// GetExchangeTimezoneOk returns a tuple with the ExchangeTimezone field value
+// GetExchangeTimezoneOk returns a tuple with the ExchangeTimezone field value if set, nil otherwise
 // and a boolean to check if the value has been set.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) GetExchangeTimezoneOk() (*string, bool) {
-	if o == nil {
+	if o == nil || IsNil(o.ExchangeTimezone) {
 		return nil, false
 	}
-	return &o.ExchangeTimezone, true
+	return o.ExchangeTimezone, true
 }
 
-// SetExchangeTimezone sets field value
+// HasExchangeTimezone returns a boolean if a field has been set.
+func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) HasExchangeTimezone() bool {
+	if o != nil && !IsNil(o.ExchangeTimezone) {
+		return true
+	}
+
+	return false
+}
+
+// SetExchangeTimezone gets a reference to the given string and assigns it to the ExchangeTimezone field.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) SetExchangeTimezone(v string) {
-	o.ExchangeTimezone = v
+	o.ExchangeTimezone = &v
 }
 
-// GetExchange returns the Exchange field value
+// GetExchange returns the Exchange field value if set, zero value otherwise.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) GetExchange() string {
-	if o == nil {
+	if o == nil || IsNil(o.Exchange) {
 		var ret string
 		return ret
 	}
-
-	return o.Exchange
+	return *o.Exchange
 }
 
-// GetExchangeOk returns a tuple with the Exchange field value
+// GetExchangeOk returns a tuple with the Exchange field value if set, nil otherwise
 // and a boolean to check if the value has been set.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) GetExchangeOk() (*string, bool) {
-	if o == nil {
+	if o == nil || IsNil(o.Exchange) {
 		return nil, false
 	}
-	return &o.Exchange, true
+	return o.Exchange, true
 }
 
-// SetExchange sets field value
+// HasExchange returns a boolean if a field has been set.
+func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) HasExchange() bool {
+	if o != nil && !IsNil(o.Exchange) {
+		return true
+	}
+
+	return false
+}
+
+// SetExchange gets a reference to the given string and assigns it to the Exchange field.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) SetExchange(v string) {
-	o.Exchange = v
+	o.Exchange = &v
 }
 
-// GetMicCode returns the MicCode field value
+// GetMicCode returns the MicCode field value if set, zero value otherwise.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) GetMicCode() string {
-	if o == nil {
+	if o == nil || IsNil(o.MicCode) {
 		var ret string
 		return ret
 	}
-
-	return o.MicCode
+	return *o.MicCode
 }
 
-// GetMicCodeOk returns a tuple with the MicCode field value
+// GetMicCodeOk returns a tuple with the MicCode field value if set, nil otherwise
 // and a boolean to check if the value has been set.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) GetMicCodeOk() (*string, bool) {
-	if o == nil {
+	if o == nil || IsNil(o.MicCode) {
 		return nil, false
 	}
-	return &o.MicCode, true
+	return o.MicCode, true
 }
 
-// SetMicCode sets field value
+// HasMicCode returns a boolean if a field has been set.
+func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) HasMicCode() bool {
+	if o != nil && !IsNil(o.MicCode) {
+		return true
+	}
+
+	return false
+}
+
+// SetMicCode gets a reference to the given string and assigns it to the MicCode field.
 func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) SetMicCode(v string) {
-	o.MicCode = v
+	o.MicCode = &v
 }
 
 // GetType returns the Type field value
@@ -263,10 +291,18 @@ func (o GetTimeSeriesLinearRegAngle200ResponseMeta) ToMap() (map[string]interfac
 	toSerialize := map[string]interface{}{}
 	toSerialize["symbol"] = o.Symbol
 	toSerialize["interval"] = o.Interval
-	toSerialize["currency"] = o.Currency
-	toSerialize["exchange_timezone"] = o.ExchangeTimezone
-	toSerialize["exchange"] = o.Exchange
-	toSerialize["mic_code"] = o.MicCode
+	if !IsNil(o.Currency) {
+		toSerialize["currency"] = o.Currency
+	}
+	if !IsNil(o.ExchangeTimezone) {
+		toSerialize["exchange_timezone"] = o.ExchangeTimezone
+	}
+	if !IsNil(o.Exchange) {
+		toSerialize["exchange"] = o.Exchange
+	}
+	if !IsNil(o.MicCode) {
+		toSerialize["mic_code"] = o.MicCode
+	}
 	toSerialize["type"] = o.Type
 	toSerialize["indicator"] = o.Indicator
 	return toSerialize, nil
@@ -279,10 +315,6 @@ func (o *GetTimeSeriesLinearRegAngle200ResponseMeta) UnmarshalJSON(data []byte) 
 	requiredProperties := []string{
 		"symbol",
 		"interval",
-		"currency",
-		"exchange_timezone",
-		"exchange",
-		"mic_code",
 		"type",
 		"indicator",
 	}
