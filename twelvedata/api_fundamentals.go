@@ -4382,7 +4382,7 @@ func (r FundamentalsAPIGetProfileRequest) Execute() (*GetProfile200Response, *ht
 /*
 GetProfile Profile
 
-The profile endpoint provides detailed company information, including the company's name, industry, sector, CEO, headquarters location, and market capitalization. This data is useful for obtaining a comprehensive overview of a company's business and financial standing.
+The profile endpoint provides detailed company information, including the company's name, industry, sector, CEO, and headquarters location. This data is useful for obtaining a comprehensive overview of a company's business and financial standing.
 
 	@param ctx context.Context - for authentication, logging, cancellation, deadlines, tracing, etc. Passed from http.Request or context.Background().
 	@return FundamentalsAPIGetProfileRequest

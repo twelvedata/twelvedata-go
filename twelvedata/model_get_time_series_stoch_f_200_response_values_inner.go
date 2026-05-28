@@ -21,6 +21,16 @@ type GetTimeSeriesStochF200ResponseValuesInner struct {
 	FastK string `json:"fast_k"`
 	// fast_d value
 	FastD string `json:"fast_d"`
+	// Price at the opening of current bar. Returned when `include_ohlc` is `true`.
+	Open *string `json:"open,omitempty"`
+	// Highest price which occurred during the current bar. Returned when `include_ohlc` is `true`.
+	High *string `json:"high,omitempty"`
+	// Lowest price which occurred during the current bar. Returned when `include_ohlc` is `true`.
+	Low *string `json:"low,omitempty"`
+	// Close price at the end of the bar. Returned when `include_ohlc` is `true`.
+	Close *string `json:"close,omitempty"`
+	// Trading volume which occurred during the current bar. Returned when `include_ohlc` is `true`.
+	Volume *string `json:"volume,omitempty"`
 }
 
 type _GetTimeSeriesStochF200ResponseValuesInner GetTimeSeriesStochF200ResponseValuesInner
@@ -117,6 +127,166 @@ func (o *GetTimeSeriesStochF200ResponseValuesInner) SetFastD(v string) {
 	o.FastD = v
 }
 
+// GetOpen returns the Open field value if set, zero value otherwise.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) GetOpen() string {
+	if o == nil || IsNil(o.Open) {
+		var ret string
+		return ret
+	}
+	return *o.Open
+}
+
+// GetOpenOk returns a tuple with the Open field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) GetOpenOk() (*string, bool) {
+	if o == nil || IsNil(o.Open) {
+		return nil, false
+	}
+	return o.Open, true
+}
+
+// HasOpen returns a boolean if a field has been set.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) HasOpen() bool {
+	if o != nil && !IsNil(o.Open) {
+		return true
+	}
+
+	return false
+}
+
+// SetOpen gets a reference to the given string and assigns it to the Open field.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) SetOpen(v string) {
+	o.Open = &v
+}
+
+// GetHigh returns the High field value if set, zero value otherwise.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) GetHigh() string {
+	if o == nil || IsNil(o.High) {
+		var ret string
+		return ret
+	}
+	return *o.High
+}
+
+// GetHighOk returns a tuple with the High field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) GetHighOk() (*string, bool) {
+	if o == nil || IsNil(o.High) {
+		return nil, false
+	}
+	return o.High, true
+}
+
+// HasHigh returns a boolean if a field has been set.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) HasHigh() bool {
+	if o != nil && !IsNil(o.High) {
+		return true
+	}
+
+	return false
+}
+
+// SetHigh gets a reference to the given string and assigns it to the High field.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) SetHigh(v string) {
+	o.High = &v
+}
+
+// GetLow returns the Low field value if set, zero value otherwise.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) GetLow() string {
+	if o == nil || IsNil(o.Low) {
+		var ret string
+		return ret
+	}
+	return *o.Low
+}
+
+// GetLowOk returns a tuple with the Low field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) GetLowOk() (*string, bool) {
+	if o == nil || IsNil(o.Low) {
+		return nil, false
+	}
+	return o.Low, true
+}
+
+// HasLow returns a boolean if a field has been set.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) HasLow() bool {
+	if o != nil && !IsNil(o.Low) {
+		return true
+	}
+
+	return false
+}
+
+// SetLow gets a reference to the given string and assigns it to the Low field.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) SetLow(v string) {
+	o.Low = &v
+}
+
+// GetClose returns the Close field value if set, zero value otherwise.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) GetClose() string {
+	if o == nil || IsNil(o.Close) {
+		var ret string
+		return ret
+	}
+	return *o.Close
+}
+
+// GetCloseOk returns a tuple with the Close field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) GetCloseOk() (*string, bool) {
+	if o == nil || IsNil(o.Close) {
+		return nil, false
+	}
+	return o.Close, true
+}
+
+// HasClose returns a boolean if a field has been set.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) HasClose() bool {
+	if o != nil && !IsNil(o.Close) {
+		return true
+	}
+
+	return false
+}
+
+// SetClose gets a reference to the given string and assigns it to the Close field.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) SetClose(v string) {
+	o.Close = &v
+}
+
+// GetVolume returns the Volume field value if set, zero value otherwise.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) GetVolume() string {
+	if o == nil || IsNil(o.Volume) {
+		var ret string
+		return ret
+	}
+	return *o.Volume
+}
+
+// GetVolumeOk returns a tuple with the Volume field value if set, nil otherwise
+// and a boolean to check if the value has been set.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) GetVolumeOk() (*string, bool) {
+	if o == nil || IsNil(o.Volume) {
+		return nil, false
+	}
+	return o.Volume, true
+}
+
+// HasVolume returns a boolean if a field has been set.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) HasVolume() bool {
+	if o != nil && !IsNil(o.Volume) {
+		return true
+	}
+
+	return false
+}
+
+// SetVolume gets a reference to the given string and assigns it to the Volume field.
+func (o *GetTimeSeriesStochF200ResponseValuesInner) SetVolume(v string) {
+	o.Volume = &v
+}
+
 func (o GetTimeSeriesStochF200ResponseValuesInner) MarshalJSON() ([]byte, error) {
 	toSerialize, err := o.ToMap()
 	if err != nil {
@@ -130,6 +300,21 @@ func (o GetTimeSeriesStochF200ResponseValuesInner) ToMap() (map[string]interface
 	toSerialize["datetime"] = o.Datetime
 	toSerialize["fast_k"] = o.FastK
 	toSerialize["fast_d"] = o.FastD
+	if !IsNil(o.Open) {
+		toSerialize["open"] = o.Open
+	}
+	if !IsNil(o.High) {
+		toSerialize["high"] = o.High
+	}
+	if !IsNil(o.Low) {
+		toSerialize["low"] = o.Low
+	}
+	if !IsNil(o.Close) {
+		toSerialize["close"] = o.Close
+	}
+	if !IsNil(o.Volume) {
+		toSerialize["volume"] = o.Volume
+	}
 	return toSerialize, nil
 }
 
