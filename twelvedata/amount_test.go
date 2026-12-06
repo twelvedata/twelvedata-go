@@ -1,4 +1,4 @@
-package twelvedata_test
+package twelvedata
 
 import (
 	"context"
@@ -7,11 +7,9 @@ import (
 	"net/http/httptest"
 	"strconv"
 	"testing"
-
-	td "github.com/twelvedata/twelvedata-go/twelvedata"
 )
 
-func TestAmountKeepsCent(t *testing.T) {
+func TestGetCurrencyConversionPreservesAmountPrecision(t *testing.T) {
 	const want = 1_000_000.01
 	srv := httptest.NewServer(http.HandlerFunc(func(w http.ResponseWriter, r *http.Request) {
 		t.Log(r.URL.RequestURI())
@@ -25,12 +23,15 @@ func TestAmountKeepsCent(t *testing.T) {
 	}))
 	defer srv.Close()
 
-	cfg, err := td.NewConfig("test", srv.URL)
+	cfg, err := NewConfig("test", srv.URL)
 	if err != nil {
 		t.Fatal(err)
 	}
-	_, _, err = td.NewAPIClient(cfg).CurrenciesAPI.GetCurrencyConversion(context.Background()).
-		Symbol("EUR/USD").Amount(want).Execute()
+	client := NewAPIClient(cfg)
+	_, _, err = client.CurrenciesAPI.GetCurrencyConversion(context.Background()).
+		Symbol("EUR/USD").
+		Amount(want).
+		Execute()
 	if err != nil {
 		t.Fatal(err)
 	}
